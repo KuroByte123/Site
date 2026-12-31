@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Découvrir le métier de pentester et les bases de la cybersécurité.">
+<title>Découvrir le métier de pentester</title>
+<style>
+:root{--bg:#08111f;--panel:#101d30;--text:#edf4ff;--muted:#a9bad0;--cyan:#42e8d2;--blue:#6aa8ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#08111fee;border-bottom:1px solid #26364d;backdrop-filter:blur(10px)}
+nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-weight:800;letter-spacing:1px;color:var(--cyan)}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.92rem}
+nav a:hover{color:var(--cyan)}
+.hero{max-width:1100px;margin:auto;padding:82px 22px 65px;display:grid;grid-template-columns:1.35fr .65fr;gap:35px;align-items:center}
+.tag{display:inline-block;border:1px solid #286c70;color:var(--cyan);padding:5px 12px;border-radius:30px;font-size:.82rem;margin-bottom:18px}
+h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.05;margin-bottom:20px}
+h1 span{color:var(--cyan)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:650px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.btn{display:inline-block;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:700}
+.primary{background:var(--cyan);color:#06131b}
+.secondary{border:1px solid #435875;color:var(--text)}
+.terminal{background:#050b14;border:1px solid #29445a;border-radius:15px;padding:22px;box-shadow:0 20px 60px #0006;font-family:monospace;color:#b9f8e9}
+.terminal .dots{color:#7890a8;margin-bottom:18px}
+.terminal p{margin:8px 0}.terminal b{color:var(--cyan)}
+section{max-width:1100px;margin:auto;padding:48px 22px}
+.section-title{font-size:2rem;margin-bottom:9px}
+.sub{color:var(--muted);margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid #24364e;border-radius:14px;padding:21px}
+.card .icon{font-size:1.6rem;margin-bottom:8px}
+.card h3{margin-bottom:8px;color:#dffdf8}
+.card p{color:var(--muted);font-size:.95rem}
+.timeline{display:grid;gap:13px}
+.step{display:grid;grid-template-columns:58px 1fr;gap:15px;align-items:start;background:var(--panel);border:1px solid #24364e;padding:18px;border-radius:13px}
+.num{width:42px;height:42px;border-radius:12px;background:#153b43;color:var(--cyan);display:grid;place-items:center;font-weight:800}
+.step p{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{border:1px solid #31566a;background:#102739;padding:8px 13px;border-radius:30px;color:#d8f8ff}
+.goal{background:linear-gradient(135deg,#102c39,#14213b);border:1px solid #28616b;border-radius:16px;padding:26px}
+.goal p{color:var(--muted);margin-top:8px}
+footer{text-align:center;padding:35px 20px;color:#8195ae;border-top:1px solid #1c2b40;font-size:.9rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px}.grid{grid-template-columns:1fr}nav{align-items:flex-start;flex-direction:column}nav a{margin:0 12px 0 0}.terminal{max-width:100%}}
+</style>
+</head>
+<body>
+<header><nav>
+  <div class="logo">&lt; CYBERSÉCURITÉ /&gt;</div>
+  <div><a href="#metier">Le métier</a><a href="#missions">Missions</a><a href="#competences">Compétences</a><a href="#formation">Formation</a></div>
+</nav></header>
+
+<main>
+<section class="hero">
+  <div>
+    <div class="tag">DÉCOUVRIR LA CYBERSÉCURITÉ</div>
+    <h1>Le métier de <span>pentester</span></h1>
+    <p class="lead">Le pentester, aussi appelé testeur d'intrusion, évalue la sécurité des systèmes informatiques avec l'autorisation de leur propriétaire. Son travail aide les organisations à repérer et corriger leurs faiblesses.</p>
+    <div class="actions"><a class="btn primary" href="#metier">Découvrir le métier</a><a class="btn secondary" href="#competences">Voir les compétences</a></div>
+  </div>
+  <div class="terminal" aria-label="Illustration de terminal informatique">
+    <div class="dots">● ● ● &nbsp; terminal</div>
+    <p><b> domaine</b> = "Cybersécurité"</p>
+    <p><b> spécialité</b> = "Test d'intrusion"</p>
+    <p><b> objectif</b> = "Renforcer la sécurité"</p>
+    <p><b> règle</b> = "Autorisation obligatoire"</p>
+    <p style="color:#6aa8ff;margin-top:18px">Sécurité : apprendre et protéger.</p>
+  </div>
+</section>
+
+<section id="metier">
+  <h2 class="section-title">Qu'est-ce qu'un pentester ?</h2>
+  <p class="sub">Un spécialiste qui teste la résistance des systèmes informatiques dans un cadre légal et défini.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🔐</div><h3>Cybersécurité</h3><p>La cybersécurité vise à protéger les ordinateurs, les réseaux, les logiciels et les données contre les incidents et les accès non autorisés.</p></article>
+    <article class="card"><div class="icon">🧪</div><h3>Tests d'intrusion</h3><p>Un pentester réalise des vérifications encadrées pour identifier des vulnérabilités, sans dépasser le périmètre autorisé.</p></article>
+    <article class="card"><div class="icon">📝</div><h3>Rapports</h3><p>Après les tests, il explique les risques observés et propose des mesures pour corriger les problèmes.</p></article>
+  </div>
+</section>
+
+<section id="missions">
+  <h2 class="section-title">Les missions principales</h2>
+  <p class="sub">Les activités varient selon les projets et les autorisations données par le client.</p>
+  <div class="timeline">
+    <div class="step"><div class="num">01</div><div><h3>Préparer le test</h3><p>Définir les objectifs, les limites et les systèmes concernés avec le client.</p></div></div>
+    <div class="step"><div class="num">02</div><div><h3>Évaluer la sécurité</h3><p>Examiner les systèmes et rechercher des faiblesses dans le cadre convenu.</p></div></div>
+    <div class="step"><div class="num">03</div><div><h3>Vérifier et documenter</h3><p>Confirmer les observations de façon contrôlée et garder une trace claire des résultats.</p></div></div>
+    <div class="step"><div class="num">04</div><div><h3>Conseiller</h3><p>Rédiger un rapport compréhensible et proposer des corrections adaptées.</p></div></div>
+  </div>
+</section>
+
+<section id="competences">
+  <h2 class="section-title">Les compétences utiles</h2>
+  <p class="sub">Ces connaissances se construisent progressivement avec les cours, la pratique et des environnements d'entraînement autorisés.</p>
+  <div class="skills">
+    <span class="skill">Linux</span><span class="skill">Réseaux</span><span class="skill">Python</span>
+    <span class="skill">Windows</span><span class="skill">Sécurité informatique</span><span class="skill">Anglais</span>
+    <span class="skill">Résolution de problèmes</span><span class="skill">Rédaction</span><span class="skill">Travail en équipe</span>
+  </div>
+</section>
+
+<section id="formation">
+  <div class="goal">
+    <h2 class="section-title">Quelles études pour ce métier ?</h2>
+    <p>Plusieurs parcours peuvent mener à la cybersécurité : bac professionnel, technologique ou général, puis BTS, BUT, licence ou école spécialisée. Les compétences pratiques, les projets encadrés et l'expérience comptent également. Les conditions de recrutement varient selon les entreprises et les postes.</p>
+  </div>
+</section>
+</main>
+<footer>Page informative · Découverte du métier de pentester et de la cybersécurité</footer>
+</body>
+</html>
